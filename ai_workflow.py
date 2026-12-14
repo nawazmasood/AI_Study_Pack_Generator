@@ -21,7 +21,7 @@ import os
 from groq import Groq
 from groq import APIConnectionError, APIStatusError, APITimeoutError, RateLimitError
 
-DEFAULT_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+DEFAULT_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 MAX_STAGE_ATTEMPTS = 2
 
 
